@@ -1,9 +1,5 @@
 name: Stable Docs Publish
-on:
-  push:
-    tags:
-      - '*'
-
+on: workflow_dispatch
 jobs:
   deploy:
     runs-on: ubuntu-latest
