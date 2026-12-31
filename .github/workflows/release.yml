@@ -1,9 +1,5 @@
 name: Publish PyPI
-on:
-  push:
-    tags:
-      - '*'
-
+on: workflow_dispatch
 jobs:
   wheel-build:
     name: Build and Publish Release Artifacts
